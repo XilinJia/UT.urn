@@ -1,3 +1,11 @@
+# 1.2.0
+
+* fixed app name not showing on some launchers
+* PodciniLib upped to 1.1.10, NPEConnector to 1.2.0
+* no longer directly depend on NewPipeExtractor
+* Kotlin upped to 2.5.0
+* dependencies update
+
 # 1.1.11
 
 * updated main screen message

@@ -1,11 +1,11 @@
 [versions]
 agp = "9.5.3"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlinxCoroutinesAndroid = "1.11.0"
 kotlinxDatetime = "0.8.0"
-ktorClient = "3.6.1"
+ktorClient = "3.6.2"
 activityCompose = "1.13.0"
-composeBom = "2026.11.01"
+composeBom = "2026.12.00"
 webkit = "1.18.0"
 
 [libraries]

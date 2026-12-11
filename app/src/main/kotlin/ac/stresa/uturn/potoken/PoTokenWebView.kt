@@ -1,7 +1,10 @@
 package ac.stresa.uturn.potoken
 
 import ac.mdiq.podcini.shared.USER_AGENT
+import ac.roma.npeconnector.BadWebViewException
 import ac.roma.npeconnector.DownloaderImpl
+import ac.roma.npeconnector.PoTokenException
+import ac.roma.npeconnector.PoTokenGenerator
 import android.content.Context
 import android.os.Handler
 import android.os.Looper
@@ -23,6 +26,10 @@ import kotlin.time.Duration.Companion.seconds
 import kotlin.time.Instant
 
 // from NewPipe: https://github.com/TeamNewPipe/NewPipe
+
+fun buildExceptionForJsError(error: String): Exception {
+    return if (error.contains("SyntaxError")) BadWebViewException(error) else PoTokenException(error)
+}
 
 class PoTokenWebView private constructor(
     val context: Context,

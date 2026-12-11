@@ -1,5 +1,6 @@
 package ac.stresa.uturn.potoken
 
+import ac.roma.npeconnector.PoTokenException
 import com.grack.nanojson.JsonObject
 import com.grack.nanojson.JsonParser
 import com.grack.nanojson.JsonWriter
