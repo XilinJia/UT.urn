@@ -53,7 +53,7 @@ android {
         includeInBundle = false
     }
     compileOptions {
-//        isCoreLibraryDesugaringEnabled = true   // for NewPipeExtractor
+        isCoreLibraryDesugaringEnabled = true   // for NewPipeExtractor
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
@@ -100,7 +100,7 @@ dependencies {
    implementation("com.github.XilinJia:PodciniLib:1.1.10")
    implementation("com.github.XilinJia:NPEConnector:1.2.0")
 
-//    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs_nio:2.1.5")
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs_nio:2.1.5")
 //    implementation("com.github.teamnewpipe:NewPipeExtractor:v0.27.1")
     implementation("com.github.TeamNewPipe:nanojson:e9d656ddb49a412a5a0a5d5ef20ca7ef09549996")
     implementation("io.reactivex.rxjava3:rxjava:3.1.12")
