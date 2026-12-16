@@ -1,5 +1,6 @@
 pluginManagement {
     repositories {
+//        mavenLocal()
         google {
             content {
                 includeGroupByRegex("com\\.android.*")
@@ -17,6 +18,7 @@ pluginManagement {
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
+//        mavenLocal()
         google()
         mavenCentral()
         maven(url = uri("https://jitpack.io"))
@@ -32,7 +34,7 @@ include(":app")
 //               .using(project(":"))
 //       }
 //   }
-
+//
 //   includeBuild("../NPEConnector") {
 //       dependencySubstitution {
 //           substitute(module("com.github.XilinJia:NPEConnector"))

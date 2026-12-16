@@ -1,3 +1,7 @@
+# 1.3.0
+
+* PodciniLib upped to 1.2.0, NPEConnector to 1.3.0
+
 # 1.2.0
 
 * fixed app name not showing on some launchers
